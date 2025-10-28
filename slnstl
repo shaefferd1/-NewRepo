@@ -1,0 +1,155 @@
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Button } from "@/components/ui/button";
+
+export default function SLNSTL() {
+  const [chatOpen, setChatOpen] = useState(false);
+
+  const toggleChat = () => setChatOpen(!chatOpen);
+
+  return (
+    <div className="bg-cream min-h-screen font-sans">
+      {/* Header */}
+      <header className="bg-black text-cream flex justify-between items-center px-8 py-4 shadow-md">
+        <h1 className="text-2xl font-bold tracking-wide">SLNSTL</h1>
+        <nav className="space-x-6 hidden md:flex">
+          <a href="#about" className="hover:text-gold">About</a>
+          <a href="#events" className="hover:text-gold">Events</a>
+          <a href="#gallery" className="hover:text-gold">Gallery</a>
+          <a href="#membership" className="hover:text-gold">Membership</a>
+          <a href="#merchandise" className="hover:text-gold">Merchandise</a>
+          <a href="#contact" className="hover:text-gold">Contact</a>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section className="bg-emerald-900 text-cream py-32 text-center">
+        <motion.h2 
+          className="text-5xl font-bold mb-4"
+          initial={{ opacity: 0, y: 20 }} 
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          Where Culture Meets Connection
+        </motion.h2>
+        <p className="text-lg max-w-xl mx-auto mb-8">
+          The Soft Life Network STL is a private social and wellness group for professionals embracing luxury, culture, and community.
+        </p>
+        <Button className="bg-gold text-black font-semibold px-6 py-3 rounded-2xl hover:bg-cream">
+          Become a Member
+        </Button>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="py-20 px-6 md:px-20 bg-cream text-black text-center">
+        <h3 className="text-3xl font-bold mb-4">About Us</h3>
+        <p className="max-w-2xl mx-auto">
+          SLNSTL redefines the urban country club experience—where Black excellence, culture, and sophistication merge. We host curated events, social gatherings, and professional mixers designed to connect, empower, and inspire.
+        </p>
+      </section>
+
+      {/* Events Section */}
+      <section id="events" className="py-20 px-6 md:px-20 bg-emerald-900 text-cream text-center">
+        <h3 className="text-3xl font-bold mb-4">Upcoming Events</h3>
+        <p className="max-w-2xl mx-auto mb-6">Join our exclusive events designed to celebrate culture, connection, and community.</p>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-black p-6 rounded-2xl shadow-lg">
+            <h4 className="font-bold text-xl mb-2">Soft Life Brunch & Vibes</h4>
+            <p>December 15, 2025 | The Angad Arts Hotel Rooftop</p>
+          </div>
+          <div className="bg-black p-6 rounded-2xl shadow-lg">
+            <h4 className="font-bold text-xl mb-2">Black Excellence Golf Mixer</h4>
+            <p>April 20, 2026 | TopGolf Chesterfield</p>
+          </div>
+          <div className="bg-black p-6 rounded-2xl shadow-lg">
+            <h4 className="font-bold text-xl mb-2">The Soft Life Gala</h4>
+            <p>June 28, 2026 | St. Louis Art Museum</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Gallery Section */}
+      <section id="gallery" className="py-20 px-6 md:px-20 bg-cream text-black text-center">
+        <h3 className="text-3xl font-bold mb-6">Gallery</h3>
+        <div className="grid md:grid-cols-3 gap-6">
+          <div className="rounded-xl overflow-hidden shadow-lg bg-gray-200 h-60"></div>
+          <div className="rounded-xl overflow-hidden shadow-lg bg-gray-200 h-60"></div>
+          <div className="rounded-xl overflow-hidden shadow-lg bg-gray-200 h-60"></div>
+        </div>
+      </section>
+
+      {/* Membership Section */}
+      <section id="membership" className="py-20 px-6 md:px-20 bg-emerald-900 text-cream text-center">
+        <h3 className="text-3xl font-bold mb-4">Membership</h3>
+        <p className="max-w-2xl mx-auto mb-8">Experience exclusive access, private events, and the Soft Life lifestyle. Membership applications open soon.</p>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-black p-6 rounded-2xl">
+            <h4 className="font-bold text-xl mb-2">Standard</h4>
+            <p>Access to community events and early notifications.</p>
+          </div>
+          <div className="bg-black p-6 rounded-2xl">
+            <h4 className="font-bold text-xl mb-2">Premier</h4>
+            <p>All Standard benefits plus exclusive invitations and concierge access.</p>
+          </div>
+          <div className="bg-black p-6 rounded-2xl">
+            <h4 className="font-bold text-xl mb-2">Founders Circle</h4>
+            <p>Limited access tier for the visionaries who helped shape SLNSTL.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Merchandise Section */}
+      <section id="merchandise" className="py-20 px-6 md:px-20 bg-cream text-black text-center">
+        <h3 className="text-3xl font-bold mb-4">Merchandise</h3>
+        <p className="max-w-2xl mx-auto mb-8">Shop our exclusive line of Soft Life apparel and accessories to elevate your everyday luxury.</p>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-white border p-6 rounded-2xl shadow-lg">
+            <h4 className="font-semibold text-lg mb-2">SLNSTL Polo Shirt</h4>
+            <p>$55</p>
+          </div>
+          <div className="bg-white border p-6 rounded-2xl shadow-lg">
+            <h4 className="font-semibold text-lg mb-2">Soft Life Wine Glass</h4>
+            <p>$25</p>
+          </div>
+          <div className="bg-white border p-6 rounded-2xl shadow-lg">
+            <h4 className="font-semibold text-lg mb-2">Luxury Cap</h4>
+            <p>$30</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Concierge Assistant */}
+      <div className="fixed bottom-6 right-6">
+        <motion.button 
+          onClick={toggleChat} 
+          className="bg-gold text-black rounded-full p-4 shadow-lg hover:bg-emerald-800 hover:text-cream"
+          whileHover={{ scale: 1.1 }}
+        >
+          💬
+        </motion.button>
+
+        {chatOpen && (
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }} 
+            animate={{ opacity: 1, y: 0 }} 
+            className="bg-white text-black p-4 rounded-2xl w-72 shadow-2xl mt-3"
+          >
+            <h4 className="font-semibold mb-2">Soft Life Concierge</h4>
+            <p className="text-sm mb-3 italic">Hi there! How can I assist you today?</p>
+            <ul className="text-sm space-y-1">
+              <li>• How do I become a member?</li>
+              <li>• What are upcoming events?</li>
+              <li>• How do I access the members portal?</li>
+            </ul>
+            <Button className="mt-3 bg-emerald-900 text-cream w-full rounded-xl">Ask Concierge</Button>
+          </motion.div>
+        )}
+      </div>
+
+      {/* Footer */}
+      <footer className="bg-black text-cream text-center py-6 mt-20">
+        <p>© 2025 The Soft Life Network STL | All Rights Reserved</p>
+      </footer>
+    </div>
+  );
+}
